@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: YOUR NAME
+  - generic [ref=e3]:
+    - heading "Project Alpha" [level=3] [ref=e4]
+    - paragraph [ref=e5]: A cool project description goes here. It shows what you built.
+    - generic [ref=e6]:
+      - generic [ref=e7]: React
+      - generic [ref=e8]: Node.js
+      - generic [ref=e9]: WebGL
+  - generic [ref=e10]:
+    - paragraph [ref=e11]: JavaScript
+    - paragraph [ref=e14]: CSS/Animation

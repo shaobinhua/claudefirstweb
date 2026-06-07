@@ -1,0 +1,98 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link "YOUR NAME" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+      - list [ref=e5]:
+        - listitem [ref=e6]:
+          - link "About" [ref=e7] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=e8]:
+          - link "Skills" [ref=e9] [cursor=pointer]:
+            - /url: "#skills"
+        - listitem [ref=e10]:
+          - link "Projects" [ref=e11] [cursor=pointer]:
+            - /url: "#projects"
+        - listitem [ref=e12]:
+          - link "Contact" [ref=e13] [cursor=pointer]:
+            - /url: "#contact"
+  - generic [ref=e16]:
+    - heading [level=1]
+    - paragraph [ref=e17]: Full-stack Developer & Creative Coder
+    - generic [ref=e19]: 
+  - generic [ref=e23]:
+    - text: ABOUT ME
+    - heading "Building digital experiences with code and creativity." [level=2] [ref=e24]
+    - paragraph [ref=e25]: 这里是你的个人简介。描述你的背景、兴趣方向、以及你对技术的热情。让访客在第一段就能了解你是谁。
+    - paragraph [ref=e26]: 第二段可以补充更多细节，比如你的教育背景、工作经历，或者你目前正在专注的领域。
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - text: SKILLS
+      - heading "Technologies I work with" [level=2] [ref=e30]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - generic [ref=e33]: 
+        - heading "JavaScript" [level=3] [ref=e34]
+      - generic [ref=e35]:
+        - generic [ref=e36]: 
+        - heading "React" [level=3] [ref=e37]
+      - generic [ref=e38]:
+        - generic [ref=e39]: 
+        - heading "Node.js" [level=3] [ref=e40]
+      - generic [ref=e41]:
+        - generic [ref=e42]: 
+        - heading "Python" [level=3] [ref=e43]
+      - generic [ref=e44]:
+        - generic [ref=e45]: 
+        - heading "CSS / Tailwind" [level=3] [ref=e46]
+      - generic [ref=e47]:
+        - generic [ref=e48]: 
+        - heading "Git" [level=3] [ref=e49]
+      - generic [ref=e50]:
+        - generic [ref=e51]: 
+        - heading "Docker" [level=3] [ref=e52]
+      - generic [ref=e53]:
+        - generic [ref=e54]: 
+        - heading "Databases" [level=3] [ref=e55]
+  - generic [ref=e57]:
+    - generic [ref=e58]:
+      - text: PROJECTS
+      - heading "Selected works" [level=2] [ref=e59]
+    - generic [ref=e60]:
+      - article [ref=e61]:
+        - generic [ref=e62]:
+          - heading "Project Alpha" [level=3] [ref=e63]
+          - paragraph [ref=e64]: A cool project description goes here. It shows what you built and why it matters.
+          - generic [ref=e65]: React Node.js WebGL
+      - article [ref=e66]:
+        - generic [ref=e67]:
+          - heading "Project Beta" [level=3] [ref=e68]
+          - paragraph [ref=e69]: Another impressive project with a concise but compelling description.
+          - generic [ref=e70]: Python FastAPI PostgreSQL
+      - article [ref=e71]:
+        - generic [ref=e72]:
+          - heading "Project Gamma" [level=3] [ref=e73]
+          - paragraph [ref=e74]: A third project to show the breadth of your capabilities.
+          - generic [ref=e75]: Vue.js Firebase
+      - article [ref=e76]:
+        - generic [ref=e77]:
+          - heading "Project Delta" [level=3] [ref=e78]
+          - paragraph [ref=e79]: An open-source tool or library you contributed to or created.
+          - generic [ref=e80]: TypeScript CLI
+  - generic [ref=e81]:
+    - generic [ref=e83]:
+      - text: GET IN TOUCH
+      - heading "Let's work together" [level=2] [ref=e84]
+      - link "your.email@example.com" [ref=e85] [cursor=pointer]:
+        - /url: mailto:your.email@example.com
+      - generic [ref=e86]:
+        - link "GitHub" [ref=e87] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e88]: 
+        - link "LinkedIn" [ref=e89] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e90]: 
+        - link "Twitter" [ref=e91] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e92]: 
+    - paragraph [ref=e94]: © 2026 Your Name. Built with code.

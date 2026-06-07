@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_take_screenshot",
+      "Bash(mkdir -p docs/superpowers/specs)",
+      "Bash(git init *)",
+      "Bash(python3 -m http.server 8080)",
+      "Bash(python -m http.server 8080 --bind 127.0.0.1)",
+      "Bash(echo \"Server PID: $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:8080/)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git config *)",
+      "mcp__plugin_playwright_playwright__browser_evaluate",
+      "mcp__plugin_playwright_playwright__browser_click",
+      "mcp__plugin_playwright_playwright__browser_wait_for"
+    ],
+    "additionalDirectories": [
+      "e:\\claude space\\999-test\\docs\\superpowers"
+    ]
+  }
+}
