@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name - Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">YOUR NAME</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-content">
+      <h1 class="hero-title" data-typewriter="Your Name"></h1>
+      <p class="hero-subtitle">Full-stack Developer & Creative Coder</p>
+      <div class="hero-scroll">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="about-avatar"></div>
+        </div>
+        <div class="about-text reveal">
+          <span class="section-tag">ABOUT ME</span>
+          <h2 class="section-title">Building digital experiences with code and creativity.</h2>
+          <p>这里是你的个人简介。描述你的背景、兴趣方向、以及你对技术的热情。让访客在第一段就能了解你是谁。</p>
+          <p>第二段可以补充更多细节，比如你的教育背景、工作经历，或者你目前正在专注的领域。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">SKILLS</span>
+        <h2 class="section-title">Technologies I work with</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <i class="fab fa-js skill-icon"></i>
+          <h3>JavaScript</h3>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fab fa-react skill-icon"></i>
+          <h3>React</h3>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fab fa-node skill-icon"></i>
+          <h3>Node.js</h3>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fab fa-python skill-icon"></i>
+          <h3>Python</h3>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fab fa-css3-alt skill-icon"></i>
+          <h3>CSS / Tailwind</h3>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fab fa-git-alt skill-icon"></i>
+          <h3>Git</h3>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fab fa-docker skill-icon"></i>
+          <h3>Docker</h3>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fas fa-database skill-icon"></i>
+          <h3>Databases</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">PROJECTS</span>
+        <h2 class="section-title">Selected works</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-image"></div>
+          <div class="project-content">
+            <h3>Project Alpha</h3>
+            <p>A cool project description goes here. It shows what you built and why it matters.</p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">WebGL</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image"></div>
+          <div class="project-content">
+            <h3>Project Beta</h3>
+            <p>Another impressive project with a concise but compelling description.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image"></div>
+          <div class="project-content">
+            <h3>Project Gamma</h3>
+            <p>A third project to show the breadth of your capabilities.</p>
+            <div class="project-tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">Firebase</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image"></div>
+          <div class="project-content">
+            <h3>Project Delta</h3>
+            <p>An open-source tool or library you contributed to or created.</p>
+            <div class="project-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">CLI</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-content reveal">
+        <span class="section-tag">GET IN TOUCH</span>
+        <h2 class="section-title">Let's work together</h2>
+        <a href="mailto:your.email@example.com" class="contact-email">your.email@example.com</a>
+        <div class="social-links">
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>© 2026 Your Name. Built with code.</p>
+    </footer>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
