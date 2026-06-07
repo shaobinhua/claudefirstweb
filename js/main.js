@@ -166,3 +166,28 @@ window.addEventListener('resize', () => {
   resizeCanvas();
   initParticles();
 });
+
+// ===== Typewriter Effect =====
+const heroTitle = document.querySelector('.hero-title');
+const text = heroTitle.dataset.typewriter || 'Your Name';
+const typingSpeed = 80;
+
+function typeWriter() {
+  let i = 0;
+  heroTitle.innerHTML = '<span class="cursor"></span>';
+
+  function type() {
+    if (i < text.length) {
+      heroTitle.insertBefore(
+        document.createTextNode(text.charAt(i)),
+        heroTitle.querySelector('.cursor')
+      );
+      i++;
+      setTimeout(type, typingSpeed);
+    }
+  }
+
+  setTimeout(type, 300);
+}
+
+typeWriter();
